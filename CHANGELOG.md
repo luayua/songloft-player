@@ -2,6 +2,28 @@
 
 此文件记录 Songloft Flutter 客户端的版本变更，仅提供中文版本。版本 tag 的 Release 发布成功后，由 CI 根据 Conventional Commits 分类追加记录并提交到 `main`；滚动 dev 记录见 [GitHub Releases](https://github.com/songloft-org/songloft-player-flutter/releases/tag/dev)。
 
+## [v2.13.14] - 2026-11-30
+### :sparkles: 新增功能
+- [`3353f94`](https://github.com/songloft-org/songloft-player-flutter/commit/3353f94a637bbf650a00e80edfe626effcced6e6) - **jsplugin**: 在 GitHub 发现中显示插件图标 *(提交者 [@hanxi](https://github.com/hanxi))*
+- [`ed53194`](https://github.com/songloft-org/songloft-player-flutter/commit/ed53194fb31a3061743c79edaa9ca9423ec19921) - **library**: 支持重置和清空手动歌曲元数据 *(提交者 [@hanxi](https://github.com/hanxi))*
+- [`6f0a3a2`](https://github.com/songloft-org/songloft-player-flutter/commit/6f0a3a2f2c98827ac6e337499d18db7d8ffd75a6) - **player**: 增加快退和快进 10 秒 *(提交者 [@hanxi](https://github.com/hanxi))*
+- [`a650ddb`](https://github.com/songloft-org/songloft-player-flutter/commit/a650ddb17d47c9e466440a02fa8c9eb3e8be5e4d) - **navigation**: 支持隐藏首页入口 *(提交者 [@hanxi](https://github.com/hanxi))*
+- [`281bd60`](https://github.com/songloft-org/songloft-player-flutter/commit/281bd60d7a23576d22b02dd4325ed84b8f62129e) - **plugin**: 支持显示宿主播放栏和打开播放界面 *(提交者 [@hanxi](https://github.com/hanxi))*
+- [`5537607`](https://github.com/songloft-org/songloft-player-flutter/commit/5537607210fbda64330b5f5e75ca6bed15fc256d) - **navigation**: 统一内置与插件导航排序 *(提交者 [@hanxi](https://github.com/hanxi))*
+
+### :bug: 问题修复
+- [`137bc69`](https://github.com/songloft-org/songloft-player-flutter/commit/137bc6936f7780916defb0bdd2d913668051068c) - **settings**: 说明插件请求的环境变量代理回退 *(提交者 [@hanxi](https://github.com/hanxi))*
+- [`2bf1678`](https://github.com/songloft-org/songloft-player-flutter/commit/2bf16781398943b37d3eec6d59d4c025abd3129b) - **player**: 修复播放栏订阅恢复后停止更新 *(提交者 [@hanxi](https://github.com/hanxi))*
+- [`c587fea`](https://github.com/songloft-org/songloft-player-flutter/commit/c587fea9b29b5dbdecf7dd7dcdf928dbd88a1496) - **dlna**: 修复投屏元数据重复转义 *(提交者 [@hanxi](https://github.com/hanxi))*
+
+### :memo: 文档更新
+- [`9198b04`](https://github.com/songloft-org/songloft-player-flutter/commit/9198b047bda50fb61c890f4d26451bea184032c5) - **changelog**: 更新 v2.13.13 变更记录 *(提交者 [@github-actions[bot]](https://github.com/apps/github-actions))*
+- [`25c4144`](https://github.com/songloft-org/songloft-player-flutter/commit/25c4144d8fc6696cd346964c14bc1b6920b99c4b) - **release**: 使用稳定的正式版和 dev 下载入口 *(提交者 [@hanxi](https://github.com/hanxi))*
+
+### :wrench: 维护工作
+- [`169eb67`](https://github.com/songloft-org/songloft-player-flutter/commit/169eb67790d27f9cd829d5279412ecd729b82ce4) - release version 2.13.14 *(提交者 [@hanxi](https://github.com/hanxi))*
+
+
 ## [v2.13.13] - 2026-11-21
 ### :sparkles: 新增功能
 - [`c333cf8`](https://github.com/songloft-org/songloft-player-flutter/commit/c333cf80a035020e38672f9c041fd907e4f65c67) - **playlist**: 歌单和收藏支持下一首播放 songloft-org/songloft[#572](https://github.com/songloft-org/songloft-player-flutter/pull/572) *(提交者 [@hanxi](https://github.com/hanxi))*
@@ -202,3 +224,4 @@
 [v2.13.11]: https://github.com/songloft-org/songloft-player/compare/v2.13.10...v2.13.11
 [v2.13.12]: https://github.com/songloft-org/songloft-player/compare/v2.13.11...v2.13.12
 [v2.13.13]: https://github.com/songloft-org/songloft-player-flutter/compare/v2.13.12...v2.13.13
+[v2.13.14]: https://github.com/songloft-org/songloft-player-flutter/compare/v2.13.13...v2.13.14
