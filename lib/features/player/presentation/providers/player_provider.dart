@@ -1009,6 +1009,23 @@ class PlayerNotifier extends Notifier<PlayerState> {
     }
   }
 
+  /// 播放队列中指定索引的歌曲（不受播放模式影响）。
+  ///
+  /// 专供「上下滑动切歌」使用：滑到哪一页就播哪一首，语义与浏览顺序一致，
+  /// 而非走 [playNext]/[playPrev]（二者受随机/单曲等模式影响，可能跳转到
+  /// 非相邻索引，导致竖向 PageView 显示与实际播放错位）。
+  Future<void> playAt(int index) async {
+    if (index < 0 || index >= state.playlist.length) {
+      debugPrint('[Player] playAt: index $index out of range');
+      return;
+    }
+    if (index == state.currentIndex) return;
+    debugPrint(
+      '[Player] playAt: index $index -> ${state.playlist[index].title}',
+    );
+    await _playAtIndex(index);
+  }
+
   /// 播放下一首
   Future<void> playNext() async {
     debugPrint(
